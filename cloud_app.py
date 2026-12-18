@@ -25,6 +25,8 @@ def start_api():
             value = None
         if value is not None:
             env[key] = str(value)
+    if not env.get("GIGACHAT_CA_BUNDLE_FILE"):
+        env["GIGACHAT_CA_BUNDLE_FILE"] = str(ROOT / "russian_trusted_root_ca.crt")
     return subprocess.Popen([sys.executable, "-m", "src.api", "--host", "127.0.0.1", "--port", "18080"], cwd=ROOT, env=env)
 
 @st.cache_resource
@@ -34,7 +36,7 @@ def diagnose_tls():
         try:
             with socket.create_connection((host, port), timeout=6) as conn:
                 print(f"[connection-check] {host}:{port} TCP=ok", flush=True)
-                context = ssl.create_default_context()
+                context = ssl.create_default_context(cafile=str(ROOT / "russian_trusted_root_ca.crt"))
                 with context.wrap_socket(conn, server_hostname=host):
                     print(f"[connection-check] {host}:{port} TLS=ok", flush=True)
         except ssl.SSLCertVerificationError as exc:
