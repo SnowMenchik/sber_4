@@ -1,0 +1,368 @@
+{
+ "generated_at": "2026-12-07 19:48",
+ "source": "Give Me Some Credit, test split",
+ "model_version": "hgb-v1 · AUC 0.860 · 07.12.2026",
+ "decision_threshold": 0.07966132358065575,
+ "applications": [
+  {
+   "id": 1,
+   "label": "40 лет, просрочек 90+ дней: 4, лимиты выбраны полностью, платежи съедают половину дохода и больше",
+   "expected": "declined",
+   "proba": 0.9139,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 1.097587481,
+    "age": 40,
+    "NumberOfTime30-59DaysPastDueNotWorse": 6,
+    "DebtRatio": 1135,
+    "MonthlyIncome": null,
+    "NumberOfOpenCreditLinesAndLoans": 7,
+    "NumberOfTimes90DaysLate": 4,
+    "NumberRealEstateLoansOrLines": 0,
+    "NumberOfTime60-89DaysPastDueNotWorse": 5,
+    "NumberOfDependents": 0
+   }
+  },
+  {
+   "id": 2,
+   "label": "55 лет, без просрочек, лимиты выбраны на 32 %",
+   "expected": "approved",
+   "proba": 0.0334,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.316177245,
+    "age": 55,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0,
+    "DebtRatio": 0.221450403,
+    "MonthlyIncome": 3598,
+    "NumberOfOpenCreditLinesAndLoans": 6,
+    "NumberOfTimes90DaysLate": 0,
+    "NumberRealEstateLoansOrLines": 0,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0,
+    "NumberOfDependents": 1
+   }
+  },
+  {
+   "id": 3,
+   "label": "41 год, просрочек 90+ дней: 1, лимиты выбраны полностью, платежи съедают половину дохода и больше",
+   "expected": "declined",
+   "proba": 0.8665,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 1.047998171,
+    "age": 41,
+    "NumberOfTime30-59DaysPastDueNotWorse": 6,
+    "DebtRatio": 0.97600349,
+    "MonthlyIncome": 4583,
+    "NumberOfOpenCreditLinesAndLoans": 14,
+    "NumberOfTimes90DaysLate": 1,
+    "NumberRealEstateLoansOrLines": 1,
+    "NumberOfTime60-89DaysPastDueNotWorse": 2,
+    "NumberOfDependents": 1
+   }
+  },
+  {
+   "id": 4,
+   "label": "31 год, просрочек 90+ дней: 7, лимиты выбраны на 99 %, платежи съедают половину дохода и больше",
+   "expected": "declined",
+   "proba": 0.8612,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.988004798,
+    "age": 31,
+    "NumberOfTime30-59DaysPastDueNotWorse": 2,
+    "DebtRatio": 0.996498788,
+    "MonthlyIncome": 3712,
+    "NumberOfOpenCreditLinesAndLoans": 7,
+    "NumberOfTimes90DaysLate": 7,
+    "NumberRealEstateLoansOrLines": 2,
+    "NumberOfTime60-89DaysPastDueNotWorse": 2,
+    "NumberOfDependents": 1
+   }
+  },
+  {
+   "id": 5,
+   "label": "40 лет, без просрочек, лимиты выбраны на 89 %",
+   "expected": "declined",
+   "proba": 0.0914,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.885852358,
+    "age": 40,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0,
+    "DebtRatio": 0.097357772,
+    "MonthlyIncome": 4200,
+    "NumberOfOpenCreditLinesAndLoans": 3,
+    "NumberOfTimes90DaysLate": 0,
+    "NumberRealEstateLoansOrLines": 0,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0,
+    "NumberOfDependents": 5
+   }
+  },
+  {
+   "id": 6,
+   "label": "47 лет, просрочек 90+ дней: 3, лимиты выбраны на 54 %, платежи съедают половину дохода и больше",
+   "expected": "declined",
+   "proba": 0.8307,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.543794827,
+    "age": 47,
+    "NumberOfTime30-59DaysPastDueNotWorse": 1,
+    "DebtRatio": 1460,
+    "MonthlyIncome": null,
+    "NumberOfOpenCreditLinesAndLoans": 3,
+    "NumberOfTimes90DaysLate": 3,
+    "NumberRealEstateLoansOrLines": 1,
+    "NumberOfTime60-89DaysPastDueNotWorse": 1,
+    "NumberOfDependents": 0
+   }
+  },
+  {
+   "id": 7,
+   "label": "24 года, просрочек 90+ дней: 1, лимиты выбраны на 96 %, платежи съедают половину дохода и больше",
+   "expected": "declined",
+   "proba": 0.6714,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.96007984,
+    "age": 24,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0,
+    "DebtRatio": 14,
+    "MonthlyIncome": null,
+    "NumberOfOpenCreditLinesAndLoans": 2,
+    "NumberOfTimes90DaysLate": 1,
+    "NumberRealEstateLoansOrLines": 0,
+    "NumberOfTime60-89DaysPastDueNotWorse": 1,
+    "NumberOfDependents": 0
+   }
+  },
+  {
+   "id": 8,
+   "label": "34 года, без просрочек, лимиты выбраны на 68 %",
+   "expected": "declined",
+   "proba": 0.0864,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.681478308,
+    "age": 34,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0,
+    "DebtRatio": 0.416758324,
+    "MonthlyIncome": 10000,
+    "NumberOfOpenCreditLinesAndLoans": 18,
+    "NumberOfTimes90DaysLate": 0,
+    "NumberRealEstateLoansOrLines": 2,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0,
+    "NumberOfDependents": 0
+   }
+  },
+  {
+   "id": 9,
+   "label": "30 лет, просрочек 90+ дней: 3, лимиты выбраны полностью, платежи съедают половину дохода и больше",
+   "expected": "declined",
+   "proba": 0.597,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.9999999,
+    "age": 30,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0,
+    "DebtRatio": 20,
+    "MonthlyIncome": null,
+    "NumberOfOpenCreditLinesAndLoans": 0,
+    "NumberOfTimes90DaysLate": 3,
+    "NumberRealEstateLoansOrLines": 0,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0,
+    "NumberOfDependents": 0
+   }
+  },
+  {
+   "id": 10,
+   "label": "62 года, без просрочек, лимиты выбраны на 3 %",
+   "expected": "approved",
+   "proba": 0.0021,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.030533186,
+    "age": 62,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0,
+    "DebtRatio": 0.079917869,
+    "MonthlyIncome": 37500,
+    "NumberOfOpenCreditLinesAndLoans": 6,
+    "NumberOfTimes90DaysLate": 0,
+    "NumberRealEstateLoansOrLines": 2,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0,
+    "NumberOfDependents": 0
+   }
+  },
+  {
+   "id": 11,
+   "label": "63 года, просрочек 30–89 дней: 2, лимиты выбраны на 24 %",
+   "expected": "approved",
+   "proba": 0.0692,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.244880762,
+    "age": 63,
+    "NumberOfTime30-59DaysPastDueNotWorse": 2,
+    "DebtRatio": 0.406865061,
+    "MonthlyIncome": 6350,
+    "NumberOfOpenCreditLinesAndLoans": 14,
+    "NumberOfTimes90DaysLate": 0,
+    "NumberRealEstateLoansOrLines": 3,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0,
+    "NumberOfDependents": 0
+   }
+  },
+  {
+   "id": 12,
+   "label": "58 лет, без просрочек, лимиты выбраны на 8 %, платежи съедают половину дохода и больше",
+   "expected": "approved",
+   "proba": 0.0031,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.076224405,
+    "age": 58,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0,
+    "DebtRatio": 7145,
+    "MonthlyIncome": null,
+    "NumberOfOpenCreditLinesAndLoans": 11,
+    "NumberOfTimes90DaysLate": 0,
+    "NumberRealEstateLoansOrLines": 1,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0,
+    "NumberOfDependents": 2
+   }
+  },
+  {
+   "id": 13,
+   "label": "38 лет, просрочек 90+ дней: 2, лимиты выбраны полностью, платежи съедают половину дохода и больше",
+   "expected": "declined",
+   "proba": 0.8586,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 1.038365395,
+    "age": 38,
+    "NumberOfTime30-59DaysPastDueNotWorse": 3,
+    "DebtRatio": 0.644142066,
+    "MonthlyIncome": 4335,
+    "NumberOfOpenCreditLinesAndLoans": 8,
+    "NumberOfTimes90DaysLate": 2,
+    "NumberRealEstateLoansOrLines": 1,
+    "NumberOfTime60-89DaysPastDueNotWorse": 3,
+    "NumberOfDependents": 3
+   }
+  },
+  {
+   "id": 14,
+   "label": "44 года, без просрочек, лимиты выбраны на 10 %, платежи съедают половину дохода и больше",
+   "expected": "approved",
+   "proba": 0.0114,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.095127242,
+    "age": 44,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0,
+    "DebtRatio": 0.712057588,
+    "MonthlyIncome": 5000,
+    "NumberOfOpenCreditLinesAndLoans": 5,
+    "NumberOfTimes90DaysLate": 0,
+    "NumberRealEstateLoansOrLines": 1,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0,
+    "NumberOfDependents": 0
+   }
+  },
+  {
+   "id": 15,
+   "label": "42 года, без просрочек, лимиты выбраны на 6 %",
+   "expected": "approved",
+   "proba": 0.0191,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.059873027,
+    "age": 42,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0,
+    "DebtRatio": 0.405276034,
+    "MonthlyIncome": 9400,
+    "NumberOfOpenCreditLinesAndLoans": 9,
+    "NumberOfTimes90DaysLate": 0,
+    "NumberRealEstateLoansOrLines": 2,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0,
+    "NumberOfDependents": 3
+   }
+  },
+  {
+   "id": 16,
+   "label": "29 лет, просрочек 90+ дней: 2, лимиты выбраны полностью, платежи съедают половину дохода и больше",
+   "expected": "declined",
+   "proba": 0.8584,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 1.051749485,
+    "age": 29,
+    "NumberOfTime30-59DaysPastDueNotWorse": 4,
+    "DebtRatio": 0.91145387,
+    "MonthlyIncome": 3500,
+    "NumberOfOpenCreditLinesAndLoans": 11,
+    "NumberOfTimes90DaysLate": 2,
+    "NumberRealEstateLoansOrLines": 1,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0,
+    "NumberOfDependents": 1
+   }
+  },
+  {
+   "id": 17,
+   "label": "47 лет, без просрочек, лимиты выбраны на 13 %, платежи съедают половину дохода и больше",
+   "expected": "approved",
+   "proba": 0.0796,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.129846999,
+    "age": 47,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0,
+    "DebtRatio": 1.216629852,
+    "MonthlyIncome": 6337,
+    "NumberOfOpenCreditLinesAndLoans": 11,
+    "NumberOfTimes90DaysLate": 0,
+    "NumberRealEstateLoansOrLines": 3,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0,
+    "NumberOfDependents": 0
+   }
+  },
+  {
+   "id": 18,
+   "label": "47 лет, без просрочек, лимиты почти не использованы, платежи съедают половину дохода и больше",
+   "expected": "approved",
+   "proba": 0.0704,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0,
+    "age": 47,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0,
+    "DebtRatio": 0.857734609,
+    "MonthlyIncome": 7000,
+    "NumberOfOpenCreditLinesAndLoans": 10,
+    "NumberOfTimes90DaysLate": 0,
+    "NumberRealEstateLoansOrLines": 5,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0,
+    "NumberOfDependents": 0
+   }
+  },
+  {
+   "id": 19,
+   "label": "36 лет, без просрочек, лимиты выбраны на 6 %",
+   "expected": "approved",
+   "proba": 0.0137,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.063486251,
+    "age": 36,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0,
+    "DebtRatio": 0.228494321,
+    "MonthlyIncome": 8892,
+    "NumberOfOpenCreditLinesAndLoans": 10,
+    "NumberOfTimes90DaysLate": 0,
+    "NumberRealEstateLoansOrLines": 2,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0,
+    "NumberOfDependents": 0
+   }
+  },
+  {
+   "id": 20,
+   "label": "67 лет, просрочек 90+ дней: 4, лимиты выбраны на 88 %, платежи съедают половину дохода и больше",
+   "expected": "declined",
+   "proba": 0.854,
+   "features": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.877402819,
+    "age": 67,
+    "NumberOfTime30-59DaysPastDueNotWorse": 3,
+    "DebtRatio": 1.410140443,
+    "MonthlyIncome": 4200,
+    "NumberOfOpenCreditLinesAndLoans": 12,
+    "NumberOfTimes90DaysLate": 4,
+    "NumberRealEstateLoansOrLines": 3,
+    "NumberOfTime60-89DaysPastDueNotWorse": 1,
+    "NumberOfDependents": 0
+   }
+  }
+ ]
+}

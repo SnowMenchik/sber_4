@@ -1,0 +1,54 @@
+{
+  "features": [
+    "RevolvingUtilizationOfUnsecuredLines",
+    "age",
+    "NumberOfTime30-59DaysPastDueNotWorse",
+    "DebtRatio",
+    "MonthlyIncome",
+    "NumberOfOpenCreditLinesAndLoans",
+    "NumberOfTimes90DaysLate",
+    "NumberRealEstateLoansOrLines",
+    "NumberOfTime60-89DaysPastDueNotWorse",
+    "NumberOfDependents"
+  ],
+  "medians": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.1511691145,
+    "age": 52.0,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0.0,
+    "DebtRatio": 0.367346939,
+    "MonthlyIncome": 5400.0,
+    "NumberOfOpenCreditLinesAndLoans": 8.0,
+    "NumberOfTimes90DaysLate": 0.0,
+    "NumberRealEstateLoansOrLines": 1.0,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0.0,
+    "NumberOfDependents": 0.0
+  },
+  "clips": {
+    "DebtRatio": 4948.029999999984,
+    "NumberOfTimes90DaysLate": 3.0
+  },
+  "mean": {
+    "RevolvingUtilizationOfUnsecuredLines": 6.609384390728578,
+    "age": 52.311277777777775,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0.4296333333333333,
+    "DebtRatio": 315.2757676352106,
+    "MonthlyIncome": 6375.245777777778,
+    "NumberOfOpenCreditLinesAndLoans": 8.478277777777778,
+    "NumberOfTimes90DaysLate": 0.08671111111111111,
+    "NumberRealEstateLoansOrLines": 1.019188888888889,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0.2494,
+    "NumberOfDependents": 0.7336555555555555
+  },
+  "std": {
+    "RevolvingUtilizationOfUnsecuredLines": 267.95389775567304,
+    "age": 14.755314881634103,
+    "NumberOfTime30-59DaysPastDueNotWorse": 4.288416397563195,
+    "DebtRatio": 903.0213983449263,
+    "MonthlyIncome": 11999.913265218669,
+    "NumberOfOpenCreditLinesAndLoans": 5.183436797526388,
+    "NumberOfTimes90DaysLate": 0.4015152756038179,
+    "NumberRealEstateLoansOrLines": 1.1404962895788877,
+    "NumberOfTime60-89DaysPastDueNotWorse": 4.251768217263652,
+    "NumberOfDependents": 1.1047798037126484
+  }
+}

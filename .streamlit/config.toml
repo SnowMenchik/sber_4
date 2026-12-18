@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#1769aa"
+backgroundColor = "#f3f7fb"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#172b4d"
+font = "sans serif"
+
+[server]
+headless = true
+
+[client]
+# Служебное меню Streamlit (⋮ справа вверху: Rerun, Deploy, Record screen…) — это инструменты разработчика,
+# показываются при открытии через localhost. Для демо скрываем меню и плашку «Made with Streamlit».
+# Разработчику вернуть:  python -m streamlit run frontend/app.py --client.toolbarMode developer
+toolbarMode = "minimal"

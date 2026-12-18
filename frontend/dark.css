@@ -1,0 +1,223 @@
+/* Дополнительные цвета только для тёмного режима. Светлая тема не меняется. */
+:root { color-scheme: dark; --bg:#111820; --surface:#1b2631; --ink:#e7eff5; --muted:#afc0ce; --line:#3c4b58; --navy:#e8f1f7; }
+.stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"],
+[data-testid="stMain"], [data-testid="stBottom"] { background:#111820 !important; color:#e7eff5 !important; }
+[data-testid="stSidebar"], [data-testid="stSidebar"] > div:first-child { background:#18212b !important; border-color:#354653 !important; }
+h1,h2,h3,h4, .masthead-bottom h1, .brand-name, .trust-heading,
+.section-heading-v5 h2, .scenario-card h3, .trust-item strong { color:#e8f1f7 !important; }
+[data-testid="stMarkdownContainer"] p, .stMarkdown p, [data-testid="stCaptionContainer"] p,
+label, [data-testid="stWidgetLabel"] p, .page-lead-v5, .form-description-v5,
+.scenario-card p, .trust-item span, .decision-sub, .reason-row p,
+.masthead-brandline, .sidebar-section-label, .brand-caption, .component-status { color:#c2d0da !important; }
+.product-masthead { border-color:#3c4b58 !important; }
+.scenario-card, .feature-card, .surface-card, .reason-row, [data-testid="stMetric"],
+[data-testid="stChatMessage"], [data-testid="stForm"], .trust-strip, .form-footnote-v5 {
+  background:#202d39 !important; border-color:#3c4b58 !important; color:#e7eff5 !important;
+}
+[data-testid="stMetricLabel"], [data-testid="stMetricValue"] { color:#e8f1f7 !important; }
+.stTextInput input, .stTextArea textarea, .stNumberInput input, [data-baseweb="select"] > div,
+[data-baseweb="input"] > div, [data-baseweb="textarea"] > div, [data-testid="stChatInput"] textarea {
+  background:#253543 !important; border-color:#506475 !important; color:#edf4f8 !important;
+}
+.stTextInput input::placeholder, .stTextArea textarea::placeholder,
+[data-testid="stChatInput"] textarea::placeholder { color:#b4c5d0 !important; }
+[data-baseweb="popover"], [data-baseweb="menu"], [role="listbox"] { background:#253543 !important; }
+[data-baseweb="select"] *, [data-baseweb="popover"] *, [role="listbox"] * { color:#edf4f8 !important; }
+.stButton button[kind="secondary"], .stButton button[data-testid="stBaseButton-secondary"] {
+  background:#263746 !important; border-color:#516779 !important; color:#edf4f8 !important;
+}
+.stButton button[kind="secondary"] p, .stButton button[kind="secondary"] span,
+.stButton button[data-testid="stBaseButton-secondary"] p { color:#edf4f8 !important; }
+[data-testid="stSidebar"] [data-testid="stButton"] button[kind="secondary"],
+[data-testid="stSidebar"] [data-testid="stButton"] button[kind="secondary"] p,
+[data-testid="stSidebar"] [data-testid="stButton"] button[kind="secondary"] span { color:#dbe8f0 !important; }
+[data-testid="stSidebar"] [data-testid="stButton"] button[kind="primary"] {
+  background:#2c4b60 !important; border-color:#597b90 !important; color:#fff !important;
+}
+[data-testid="stSidebar"] [data-testid="stButton"] button[kind="primary"] p,
+[data-testid="stSidebar"] [data-testid="stButton"] button[kind="primary"] span { color:#fff !important; }
+[data-testid="stSidebar"] [data-testid="stButton"] button:hover,
+[data-testid="stSidebar"] [data-testid="stButton"] button:hover p,
+[data-testid="stSidebar"] [data-testid="stButton"] button:hover span { color:#fff !important; }
+[data-testid="stSidebar"] [data-testid="stButton"] button[kind="secondary"]:hover { background:#2c3f4e !important; }
+[data-baseweb="tab-list"] button { color:#dce8ef !important; }
+[data-testid="stExpander"], [data-testid="stStatusWidget"] { background:#202d39 !important; border-color:#506475 !important; color:#e7eff5 !important; }
+.hero-v5 { background:#183449 !important; }
+.hero-main h2, .hero-main p, .hero-flow-item strong { color:#fff !important; }
+.section-kicker, .form-section-label, .scenario-number { color:#8dc8e9 !important; }
+.reason-rank { color:#b5ddf5 !important; background:#29475d !important; }
+.audit-chip { color:#e8f1f7 !important; background:#34485a !important; }
+.guard-badge.allow { color:#a6efbc !important; background:#244c36 !important; }
+.guard-badge.rewrite { color:#ffe6a4 !important; background:#58491f !important; }
+.guard-badge.block { color:#ffc2bd !important; background:#5a302f !important; }
+hr { border-color:#3c4b58 !important; }
+
+/* Информационные сообщения на всех страницах: контраст в тёмном режиме. */
+[data-testid="stAlert"], [data-testid="stAlert"] [role="alert"],
+[data-testid="stToast"], [data-testid="stNotification"] {
+  background: #263746 !important;
+  color: #f0f6fa !important;
+  border: 1px solid #526a7b !important;
+}
+[data-testid="stAlert"] p, [data-testid="stAlert"] span,
+[data-testid="stAlert"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stAlert"] strong, [data-testid="stToast"] p,
+[data-testid="stNotification"] p { color: #f0f6fa !important; }
+[data-testid="stAlert"] a, [data-testid="stToast"] a { color: #a5d9fb !important; }
+[data-testid="stAlert"] svg, [data-testid="stToast"] svg { color: #bfe4fb !important; }
+
+/* Логотип в тёмной теме: достаточно контраста иконки и подложки. */
+[data-testid="stSidebar"] .brand-mark { background:#334c5e !important; color:#f3f8fb !important; }
+[data-testid="stSidebar"] .brand-mark svg { color:#f3f8fb !important; }
+
+/* Формы Streamlit/BaseWeb: переопределяем и обёртки, и внутренние элементы. */
+.stApp [data-testid="stSelectbox"] [data-baseweb="select"] > div,
+.stApp [data-testid="stMultiSelect"] [data-baseweb="select"] > div {
+  background-color: #253543 !important;
+  border-color: #506475 !important;
+  color: #edf4f8 !important;
+}
+.stApp [data-testid="stSelectbox"] [data-baseweb="select"] > div > div,
+.stApp [data-testid="stMultiSelect"] [data-baseweb="select"] > div > div {
+  background-color: transparent !important;
+  color: #edf4f8 !important;
+}
+.stApp [data-testid="stSelectbox"] [data-baseweb="select"] input,
+.stApp [data-testid="stSelectbox"] [data-baseweb="select"] span,
+.stApp [data-testid="stSelectbox"] [data-baseweb="select"] svg,
+.stApp [data-testid="stMultiSelect"] [data-baseweb="select"] span,
+.stApp [data-testid="stMultiSelect"] [data-baseweb="select"] svg {
+  color: #edf4f8 !important;
+  fill: currentColor;
+}
+[data-baseweb="popover"] [role="listbox"], [data-baseweb="popover"] [role="option"],
+[data-baseweb="menu"], [role="listbox"], [role="listbox"] [role="option"] {
+  background-color: #253543 !important;
+  color: #edf4f8 !important;
+}
+[data-baseweb="popover"] [role="option"]:hover, [role="listbox"] [role="option"]:hover,
+[data-baseweb="popover"] [role="option"][aria-selected="true"] {
+  background-color: #375064 !important;
+  color: #fff !important;
+}
+.stApp [data-testid="stNumberInput"] button,
+.stApp [data-testid="stNumberInput"] button svg,
+.stApp [data-testid="stTooltipIcon"] svg {
+  color: #cfdee8 !important;
+  fill: currentColor;
+}
+
+/* В новых версиях Streamlit selectbox использует React Aria вместо BaseWeb. */
+.stApp [data-testid="stSelectbox"] [role="group"],
+.stApp [data-testid="stMultiSelect"] [role="group"] {
+  background: #253543 !important;
+  border-color: #506475 !important;
+  color: #edf4f8 !important;
+}
+.stApp [data-testid="stSelectbox"] input[role="combobox"],
+.stApp [data-testid="stMultiSelect"] input[role="combobox"] {
+  background: transparent !important;
+  color: #edf4f8 !important;
+  -webkit-text-fill-color: #edf4f8 !important;
+}
+.stApp [data-testid="stSelectbox"] [role="group"] button,
+.stApp [data-testid="stSelectbox"] [role="group"] svg,
+.stApp [data-testid="stMultiSelect"] [role="group"] button,
+.stApp [data-testid="stMultiSelect"] [role="group"] svg {
+  color: #edf4f8 !important;
+}
+[data-testid="stSelectboxVirtualDropdown"] {
+  background: #253543 !important;
+  border-color: #506475 !important;
+}
+
+/* Статусы и раскрывающиеся блоки Streamlit: отдельно окрашиваем их заголовок. */
+.stApp [data-testid="stExpander"] details > summary,
+.stApp [data-testid="stStatusWidget"] details > summary {
+  background: #263746 !important;
+  color: #edf4f8 !important;
+  border-color: #506475 !important;
+}
+.stApp [data-testid="stExpander"] details > summary p,
+.stApp [data-testid="stExpander"] details > summary span,
+.stApp [data-testid="stExpander"] details > summary svg,
+.stApp [data-testid="stStatusWidget"] details > summary p,
+.stApp [data-testid="stStatusWidget"] details > summary span,
+.stApp [data-testid="stStatusWidget"] details > summary svg {
+  color: #edf4f8 !important;
+}
+
+/* Внутренние поверхности уведомлений, полей ввода и индикаторов метрик. */
+.stApp [data-testid="stAlertContainer"],
+.stApp [data-testid="stTextInputRootElement"],
+.stApp [data-testid="stTextAreaRootElement"],
+.stApp [data-testid="stNumberInputContainer"],
+.stApp [data-testid="stMetricDelta"] {
+  background: #263746 !important;
+  color: #edf4f8 !important;
+  border-color: #506475 !important;
+}
+.stApp [data-testid="stAlertContainer"] p,
+.stApp [data-testid="stAlertContainer"] span,
+.stApp [data-testid="stAlertContainer"] svg,
+.stApp [data-testid="stMetricDelta"] p,
+.stApp [data-testid="stMetricDelta"] span,
+.stApp [data-testid="stMetricDelta"] svg { color: #edf4f8 !important; }
+.stApp [data-testid="stNumberInputContainer"] button,
+.stApp [data-testid="stNumberInputContainer"] button svg,
+.stApp [data-testid="stTextInputRootElement"] button,
+.stApp [data-testid="stTextInputRootElement"] button svg { color: #d6e6ef !important; }
+.stApp [data-testid="stBaseButton-headerNoPadding"],
+.stApp [data-testid="stBaseButton-headerNoPadding"] span,
+.stApp [data-testid="stBaseButton-headerNoPadding"] svg { color: #d6e6ef !important; }
+
+/* Подписи полей и переключателей: без цвета из светлой темы. */
+.stApp [data-testid="stWidgetLabel"],
+.stApp [data-testid="stCheckbox"] label,
+.stApp [data-testid="stToggle"] label,
+.stApp [data-testid="stRadio"] label { color: #dce8ef !important; }
+.stApp [data-testid="stWidgetLabel"] p,
+.stApp [data-testid="stCheckbox"] label p,
+.stApp [data-testid="stToggle"] label p,
+.stApp [data-testid="stRadio"] label p { color: #dce8ef !important; }
+
+/* Всплывающие подсказки полей и других элементов. */
+[data-testid="stTooltipContent"],
+[role="tooltip"] [data-testid="stTooltipContent"] {
+  background: #263746 !important;
+  color: #edf4f8 !important;
+  border: 1px solid #506475 !important;
+}
+[data-testid="stTooltipContent"] p,
+[data-testid="stTooltipContent"] span,
+[data-testid="stTooltipContent"] li,
+[data-testid="stTooltipContent"] strong { color: #edf4f8 !important; }
+[data-testid="stTooltipContent"] a { color: #a5d9fb !important; }
+
+/* Закреплённая панель чата: фон Streamlit находится во вложенной обёртке. */
+.stApp [data-testid="stBottom"] > div {
+  background: #111820 !important;
+  background-image: none !important;
+}
+.stApp [data-testid="stChatInput"] > div {
+  background: #253543 !important;
+  border-color: #506475 !important;
+  color: #edf4f8 !important;
+}
+.stApp [data-testid="stChatInputTextArea"] {
+  background: transparent !important;
+  color: #edf4f8 !important;
+  caret-color: #edf4f8 !important;
+}
+.stApp [data-testid="stChatInputSubmitButton"] {
+  background: #375064 !important;
+  color: #f0f6fa !important;
+}
+.stApp [data-testid="stChatInputSubmitButton"]:disabled {
+  background: #30414f !important;
+  color: #a7bbc8 !important;
+}
+.stApp [data-testid="stChatInputSubmitButton"]:not(:disabled):hover {
+  background: #4b6a7f !important;
+  color: #fff !important;
+}

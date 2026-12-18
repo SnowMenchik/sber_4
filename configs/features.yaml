@@ -1,0 +1,51 @@
+# Генерируется scripts/train_model.py из src/xai/features.py; руками не редактировать.
+RevolvingUtilizationOfUnsecuredLines:
+  ru: Доля использования кредитных лимитов
+  category: Долговая нагрузка
+  hint: сколько процентов доступных лимитов уже выбрано (0–1, где 1 — полностью)
+  disclosable: true
+age:
+  ru: Возраст
+  category: Возраст
+  hint: возраст заёмщика, лет
+  disclosable: false
+NumberOfTime30-59DaysPastDueNotWorse:
+  ru: Просрочки 30–59 дней
+  category: Просрочки
+  hint: сколько раз за 2 года была просрочка 30–59 дней
+  disclosable: true
+DebtRatio:
+  ru: Коэффициент долговой нагрузки
+  category: Долговая нагрузка
+  hint: отношение ежемесячных обязательств к доходу (доля)
+  disclosable: true
+MonthlyIncome:
+  ru: Месячный доход
+  category: Доход
+  hint: ежемесячный доход
+  disclosable: true
+NumberOfOpenCreditLinesAndLoans:
+  ru: Открытые кредиты и займы
+  category: Кредитная активность
+  hint: число открытых кредитов, займов и кредитных карт
+  disclosable: true
+NumberOfTimes90DaysLate:
+  ru: Просрочки 90+ дней
+  category: Просрочки
+  hint: сколько раз за 2 года была просрочка 90 дней и более
+  disclosable: true
+NumberRealEstateLoansOrLines:
+  ru: Кредиты под недвижимость
+  category: Кредитная активность
+  hint: число ипотечных кредитов и кредитов под залог недвижимости
+  disclosable: true
+NumberOfTime60-89DaysPastDueNotWorse:
+  ru: Просрочки 60–89 дней
+  category: Просрочки
+  hint: сколько раз за 2 года была просрочка 60–89 дней
+  disclosable: true
+NumberOfDependents:
+  ru: Иждивенцы
+  category: Семейная нагрузка
+  hint: число членов семьи на иждивении, не считая заёмщика
+  disclosable: true

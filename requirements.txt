@@ -1,0 +1,21 @@
+# Общие зависимости (роль 1, T1-01). UI — отдельно: frontend/requirements.txt
+-r frontend/requirements.txt
+
+pydantic>=2.5
+pytest>=8.0
+pyyaml>=6.0
+langgraph>=0.2
+
+# роль 2 — датасет, препроцессинг, модель и SHAP (src/data/preprocess.py, scripts/train_model.py, src/xai/shap_explainer.py)
+numpy>=1.26
+pandas>=2.1
+scikit-learn==1.9.1
+joblib>=1.4
+shap>=0.46
+
+# роль 3 — транспорт GigaChat (src/agents/llm.py, legacy-API: from gigachat import GigaChat;
+# from gigachat.models import Chat, Messages, MessagesRole). Работает на 0.1.x и 0.2.x
+# (проверил на 0.2.4: импорты и аргументы конструктора те же). Версию сверить: pip show gigachat
+gigachat
+fastapi>=0.115,<0.120                        # роль 1 (T1-10): REST API + Swagger (диапазон проверен тестами)
+uvicorn>=0.30                                # роль 1 (T1-10): сервер для src/api

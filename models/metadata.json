@@ -1,0 +1,138 @@
+{
+  "model_name": "HistGradientBoostingClassifier (основная) + LogisticRegression (baseline)",
+  "model_version": "hgb-v1 · AUC 0.860 · 07.12.2026",
+  "features": [
+    "RevolvingUtilizationOfUnsecuredLines",
+    "age",
+    "NumberOfTime30-59DaysPastDueNotWorse",
+    "DebtRatio",
+    "MonthlyIncome",
+    "NumberOfOpenCreditLinesAndLoans",
+    "NumberOfTimes90DaysLate",
+    "NumberRealEstateLoansOrLines",
+    "NumberOfTime60-89DaysPastDueNotWorse",
+    "NumberOfDependents"
+  ],
+  "model_file": "models/model.joblib = sklearn Pipeline [PreprocessTransformer(params) -> HistGradientBoostingClassifier]",
+  "trained_at": "2026-12-07 19:48",
+  "seed": 42,
+  "decision_threshold": 0.07966132358065575,
+  "baseline_proba": 0.06682396309895133,
+  "threshold_policy": {
+    "rule": "quantile_of_val_proba",
+    "decline_share": 0.2,
+    "note": "порог = квантиль риска на val: отказываем decline_share самых рискованных; при 0.5 отказывали бы ~2%"
+  },
+  "dataset": {
+    "name": "Give Me Some Credit (Kaggle)",
+    "rows": 150000,
+    "features": [
+      "RevolvingUtilizationOfUnsecuredLines",
+      "age",
+      "NumberOfTime30-59DaysPastDueNotWorse",
+      "DebtRatio",
+      "MonthlyIncome",
+      "NumberOfOpenCreditLinesAndLoans",
+      "NumberOfTimes90DaysLate",
+      "NumberRealEstateLoansOrLines",
+      "NumberOfTime60-89DaysPastDueNotWorse",
+      "NumberOfDependents"
+    ],
+    "base_rate": 0.06684,
+    "sha256_16": "1cb0645bf65b3d05"
+  },
+  "split": {
+    "train": 90000,
+    "val": 30000,
+    "test": 30000
+  },
+  "models": {
+    "hgb": {
+      "params": {
+        "max_iter": 400,
+        "learning_rate": 0.05,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 40,
+        "l2_regularization": 1.0,
+        "early_stopping": false,
+        "random_state": 42
+      },
+      "auc_val": 0.8596728575061721,
+      "auc_test": 0.8645195548367872,
+      "gini_test": 0.7290391096735744,
+      "brier_test": 0.04911078537267286,
+      "fit_seconds": 2.6
+    },
+    "logreg": {
+      "params": {
+        "C": 1.0,
+        "max_iter": 2000,
+        "scaled": true
+      },
+      "auc_val": 0.7698806475506181,
+      "auc_test": 0.7835214072338355,
+      "gini_test": 0.5670428144676709,
+      "brier_test": 0.05395970837933885,
+      "fit_seconds": 0.38
+    }
+  },
+  "metrics": {
+    "val": {
+      "auc": 0.8596728575061721,
+      "gini": 0.7193457150123441,
+      "brier": 0.049911743362151005,
+      "decline_share": 0.2,
+      "default_rate_among_declined": 0.23766666666666666,
+      "defaulters_caught": 0.7112219451371571,
+      "share_prob_ge_0_5": 0.021966666666666666,
+      "tp": 1426,
+      "fp": 4574,
+      "fn": 579,
+      "tn": 23421
+    },
+    "test": {
+      "auc": 0.8645195548367872,
+      "gini": 0.7290391096735744,
+      "brier": 0.04911078537267286,
+      "decline_share": 0.20123333333333332,
+      "default_rate_among_declined": 0.24217326486665564,
+      "defaulters_caught": 0.7291770573566084,
+      "share_prob_ge_0_5": 0.022333333333333334,
+      "tp": 1462,
+      "fp": 4575,
+      "fn": 543,
+      "tn": 23420
+    }
+  },
+  "feature_directions_baseline": {
+    "RevolvingUtilizationOfUnsecuredLines": "выше → риск выше",
+    "age": "выше → риск ниже",
+    "NumberOfTime30-59DaysPastDueNotWorse": "выше → риск выше",
+    "DebtRatio": "выше → риск ниже",
+    "MonthlyIncome": "выше → риск ниже",
+    "NumberOfOpenCreditLinesAndLoans": "выше → риск выше",
+    "NumberOfTimes90DaysLate": "выше → риск выше",
+    "NumberRealEstateLoansOrLines": "выше → риск выше",
+    "NumberOfTime60-89DaysPastDueNotWorse": "выше → риск ниже",
+    "NumberOfDependents": "выше → риск выше"
+  },
+  "global_importance_mean_abs_shap": {
+    "RevolvingUtilizationOfUnsecuredLines": 0.7444165974516156,
+    "NumberOfTime30-59DaysPastDueNotWorse": 0.30550122240349464,
+    "age": 0.2809522549216729,
+    "NumberOfTimes90DaysLate": 0.19713659460372535,
+    "DebtRatio": 0.15800444222907628,
+    "NumberOfOpenCreditLinesAndLoans": 0.15631189481481436,
+    "MonthlyIncome": 0.13708443348431817,
+    "NumberOfTime60-89DaysPastDueNotWorse": 0.12696171026805853,
+    "NumberRealEstateLoansOrLines": 0.12522696243963202,
+    "NumberOfDependents": 0.03290707242466556
+  },
+  "versions": {
+    "sklearn": "1.9.1",
+    "shap": "0.54.1",
+    "pandas": "3.0.3",
+    "numpy": "2.5.1",
+    "python": "3.13.18"
+  }
+}

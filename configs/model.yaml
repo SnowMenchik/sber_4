@@ -1,0 +1,13 @@
+# Конфигурация ядра (узел core графа агентов).
+# Настоящая модель — models/model.joblib (Pipeline «препроцессинг роли 2 → бустинг», T2-04/T2-06); её же грузит src/xai/shap_explainer.py.
+# decision_threshold и baseline_proba вписывает scripts/train_model.py при пересборке (make train) — руками не менять.
+# Значения ниже действуют и для заглушки (backend: stub).
+model_path: models/model.joblib        # откуда RealBackend берёт обученную модель
+metadata_path: models/metadata.json    # метрики и версия модели (model_version)
+decision_threshold: 0.079661                # proba >= порога → verdict = declined
+top_k: 3                               # сколько причин класть в shap_top_k
+backend: auto                          # auto | real | stub
+                                       #   auto — настоящая модель, если импортируется src.xai, иначе заглушка
+                                       #   real — только настоящая (ошибка, если не готова)
+                                       #   stub — только заглушка (для тестов и демо без модели)
+baseline_proba: 0.0668                  # средняя доля дефолтов в Give Me Some Credit

@@ -1,0 +1,1 @@
+streamlit>=1.47,<2.0   # width="stretch" у кнопок и таблиц (T5-21)
