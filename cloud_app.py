@@ -1,6 +1,8 @@
 """Streamlit Cloud entrypoint; API remains on local loopback."""
 import os
 import runpy
+import socket
+import ssl
 import subprocess
 import sys
 import time
@@ -25,6 +27,24 @@ def start_api():
             env[key] = str(value)
     return subprocess.Popen([sys.executable, "-m", "src.api", "--host", "127.0.0.1", "--port", "18080"], cwd=ROOT, env=env)
 
+@st.cache_resource
+def diagnose_tls():
+    # Only public GigaChat endpoints; never send credentials or request data.
+    for host, port in (("ngw.devices.sberbank.ru", 9443), ("api.giga.chat", 443)):
+        try:
+            with socket.create_connection((host, port), timeout=6) as conn:
+                print(f"[connection-check] {host}:{port} TCP=ok", flush=True)
+                context = ssl.create_default_context()
+                with context.wrap_socket(conn, server_hostname=host):
+                    print(f"[connection-check] {host}:{port} TLS=ok", flush=True)
+        except ssl.SSLCertVerificationError as exc:
+            print(f"[connection-check] {host}:{port} TLS=certificate_error code={exc.verify_code}", flush=True)
+        except (OSError, TimeoutError) as exc:
+            print(f"[connection-check] {host}:{port} failure={type(exc).__name__}", flush=True)
+    return True
+
+
+diagnose_tls()
 process = start_api()
 if process.poll() is not None:
     st.error("Не удалось запустить API. Перезапустите приложение и проверьте журналы Streamlit Cloud.")
